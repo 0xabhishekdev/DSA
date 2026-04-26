@@ -11,7 +11,7 @@
 
 ## DSA
 
-- [ ] Arrays
+- [ ] Arrays - started
 - [ ] Strings
 - [ ] Linked List
 - [ ] Stack and Queue

@@ -2,13 +2,13 @@
 
 ## This Week's Focus
 
-Write the main topic or project for this week.
+Start DSA with arrays/lists.
 
 ## Weekly Schedule
 
 - Monday: Programming basics
-- Tuesday: DSA practice
-- Wednesday: DSA practice
+- Tuesday: Array concepts and indexing
+- Wednesday: Array loops and basic exercises
 - Thursday: Project work
 - Friday: Revise mistakes
 - Saturday: Build or improve something

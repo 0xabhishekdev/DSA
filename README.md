@@ -14,3 +14,17 @@ This folder is my personal workspace for learning programming, improving DSA, cr
 ## Beginner Rule
 
 Learn small, practice daily, build often, and track mistakes.
+
+## Jupyter Setup
+
+This workspace uses a project-level Conda environment in `.conda/`.
+
+Start notebooks with:
+
+```bash
+cd /Users/skynet/Documents/DSA
+conda activate /Users/skynet/Documents/DSA/.conda
+jupyter notebook
+```
+
+See `00-roadmap/jupyter-setup.md` for details.
